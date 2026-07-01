@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="br-pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novo Produto</title>
+  </head>
+  <body>
+    <h1>Cadastrar Produto</h1>
+
+    <form action="/produtos" method="post">
+      <label>Nome:</label>
+      <input type="text" name="nome" />
+      <br /><br />
+      <label>Preço:</label>
+      <input type="float" name="preco" />
+      <br /><br />
+      <label>Quantidade:</label>
+      <input type="number" name="quantidade" />
+      <br /><br />
+      <button type="submit">Cadastrar</button>
+    </form>
+  </body>
+</html>
